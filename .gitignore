@@ -1,0 +1,35 @@
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Editor & IDE Files
+# ========================
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ========================
+# Logs
+# ========================
+*.log
+npm-debug.log*
+
+# ========================
+# Node (if used later)
+# ========================
+node_modules/
+dist/
+.env
+.env.local
+
+# ========================
+# Temp & Build Artifacts
+# ========================
+*.tmp
+*.bak
+*.swp
